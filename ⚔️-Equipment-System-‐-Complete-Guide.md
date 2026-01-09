@@ -1,5 +1,3 @@
-# ⚔️ Equipment System - Complete Guide
-
 ## 🎮 **How It Works**
 
 ### **1. Earning Equipment**
