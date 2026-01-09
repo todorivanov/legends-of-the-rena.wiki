@@ -1,5 +1,3 @@
-# Character Classes Guide - Legends of the Arena
-
 ## Overview
 Choose from **10 unique character classes**, each with distinct playstyles, passive abilities, and combat mechanics!
 
