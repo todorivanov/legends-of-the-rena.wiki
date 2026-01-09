@@ -1,5 +1,3 @@
-# Combo System Documentation
-
 ## Overview
 
 The Combo System adds depth to combat by rewarding players for executing specific action sequences. When you perform certain combinations of attacks, skills, and defensive moves, you trigger powerful combo effects that can turn the tide of battle.
