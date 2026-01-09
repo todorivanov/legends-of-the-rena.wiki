@@ -1,7 +1,3 @@
-
-
-# Status Effect System Guide
-
 ## Overview
 
 Version 4.7.0 introduces an enhanced status effect system with **17 different effects** and a comprehensive **interaction matrix** that creates strategic depth in combat.
