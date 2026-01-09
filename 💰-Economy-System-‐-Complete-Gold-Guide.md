@@ -1,5 +1,3 @@
-# 💰 Economy System - Complete Gold Guide
-
 ## 🎮 **What is the Economy System?**
 
 Legends of the Arena features a complete **gold-based economy**! Earn gold through battles and missions, spend it at the marketplace, and manage your resources strategically to become the ultimate champion!
