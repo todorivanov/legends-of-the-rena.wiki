@@ -1,5 +1,3 @@
-# 🏆 Tournament Mode - Complete Guide
-
 ## 🎮 **What is Tournament Mode?**
 
 Tournament Mode is a **bracket-style championship** where you face 4 opponents in successive battles to become the ultimate champion! Win all 3 rounds to claim the grand prize!
