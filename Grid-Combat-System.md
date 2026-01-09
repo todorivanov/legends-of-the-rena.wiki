@@ -1,5 +1,3 @@
-# Grid Combat System
-
 ## Overview
 
 Version 4.7.0 introduces a **tactical 5x5 grid combat system** that adds positional strategy, terrain effects, and tactical depth to battles.
