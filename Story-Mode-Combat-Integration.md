@@ -1,5 +1,3 @@
-# Story Mode Combat Integration
-
 ## Overview
 Story mode combat is now fully integrated with the existing combat system, allowing players to experience missions with objective tracking, rewards, and progression.
 
