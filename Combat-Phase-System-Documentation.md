@@ -1,5 +1,3 @@
-# Combat Phase System Documentation
-
 ## Overview
 
 The Combat Phase System provides a structured, event-driven approach to combat with clear phases, event hooks, and action queuing. This makes combat more predictable, extensible, and easier to debug.
