@@ -1,5 +1,3 @@
-## AI System Documentation
-
 ## Overview
 
 The game now features an advanced AI system using behavior trees and personality traits, replacing the simple if/else decision-making with sophisticated, adaptive AI opponents.
