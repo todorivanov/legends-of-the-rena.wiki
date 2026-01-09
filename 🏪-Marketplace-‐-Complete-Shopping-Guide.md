@@ -1,5 +1,3 @@
-# 🏪 Marketplace - Complete Shopping Guide
-
 ## 💰 **What is the Marketplace?**
 
 The Marketplace is your one-stop shop for all equipment needs! **Buy** powerful gear, **sell** unwanted items, **repair** damaged equipment, and stock up on consumables. The shop inventory **rotates every 24 hours**, so check back daily for new items!
