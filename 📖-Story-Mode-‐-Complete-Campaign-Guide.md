@@ -1,5 +1,3 @@
-# 📖 Story Mode - Complete Campaign Guide
-
 ## 🎮 **What is Story Mode?**
 
 Story Mode is an epic **25-mission campaign** where you journey from a novice fighter to a legendary champion. Battle through **5 unique regions**, face powerful bosses, and uncover the secrets of the arena!
