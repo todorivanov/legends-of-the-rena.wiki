@@ -1,5 +1,3 @@
-# 🏅 Achievements System - Complete Guide
-
 ## 🎯 **What Are Achievements?**
 
 Achievements are special milestones you can unlock by completing specific challenges in Object Fighter! Each achievement rewards you with XP and adds to your overall completion percentage.
