@@ -1,5 +1,3 @@
-# 🏃 Interactive Grid Movement Guide
-
 ## Overview
 
 The grid combat system now supports **interactive movement**, allowing players to click on the battlefield to reposition their fighters strategically.
