@@ -1,5 +1,3 @@
-# 🎮 Difficulty System - Complete Guide
-
 ## ⚙️ **Overview**
 
 The Difficulty System allows you to customize your gameplay experience! Choose from 4 difficulty levels, each with unique modifiers, rewards, and challenges.
